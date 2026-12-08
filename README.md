@@ -30,7 +30,7 @@ This profile serves as a central gateway to my ongoing research initiatives, fou
 
 # **B E A S T**
 
-## **Biological Entity Artificial System Tethering**
+## **Biological, Entity, Artificial, System, Tethering**
 
 - **B** — Biological
 - **E** — Entity
@@ -44,7 +44,7 @@ This profile serves as a central gateway to my ongoing research initiatives, fou
 
 
 
-**BEAST** — The connection: *Biological Entity Artificial System Tethering.*
+**BEAST** — The connection: *Biological, Entity, Artificial, System, Tethering.*
 
 
 
@@ -66,7 +66,7 @@ IMAGE is a concept exploring the emergence, development, and identity of artific
 
 ## BEAST
 
-**Biological Entity Artificial System Tethering.**
+**Biological, Entity, Artificial, System, Tethering.**
 
 
 
