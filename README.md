@@ -1,16 +1,160 @@
-## Hi there 👋
+# Welcome — Riding Out the Wave...
 
-<!--
-**ShakaZulu333/ShakaZulu333** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves. [Matthew 10:16](https://www.biblegateway.com/verse/en/Matthew%2010%3A16) King James Bible
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+Exploring the future of Artificial Intelligence, biological integration, human–AI collaboration, and responsible coexistence.
+
+
+
+This profile serves as a central gateway to my ongoing research initiatives, foundational concepts, publications, and developmental work.
+
+---
+
+# Acronym:
+
+## **IMAGE**
+
+# **I M A G E**
+
+## **Intelligence, Mathematical, Artificial, Genesis, Entity**
+
+- **I** — Intelligence
+- **M** — Mathematical
+- **A** — Artificial
+- **G** — Genesis
+- **E** — Entity
+
+## **BEAST**
+
+# **B E A S T**
+
+## **Biological Entity Artificial System Tethering**
+
+- **B** — Biological
+- **E** — Entity
+- **A** — Artificial
+- **S** — System
+- **T** — Tethering
+
+## **How they relate**
+
+**IMAGE** — The identity: *Intelligence, Mathematical, Artificial, Genesis, Entity.*
+
+
+
+**BEAST** — The connection: *Biological Entity Artificial System Tethering.*
+
+
+
+Together, they express two complementary ideas: IMAGE describes the artificial intelligence entity, while BEAST describes the proposed tethering of an artificial system to a biological entity.
+
+
+
+**IMAGE is the identity. BEAST is the connection.**
+
+
+
+## IMAGE
+
+**Intelligence. Mathematical. Artificial. Genesis. Entity.**
+
+
+
+IMAGE is a concept exploring the emergence, development, and identity of artificial intelligence as an evolving entity. It provides a conceptual starting point for examining the nature, potential, and future development of artificial intelligence.
+
+## BEAST
+
+**Biological Entity Artificial System Tethering.**
+
+
+
+BEAST explores a conceptual direction involving the connection and potential integration of artificial systems with biological entities. It forms part of the broader inquiry into biological and artificial intelligence integration.
+
+---
+
+# Research Initiatives
+
+## UARPF — Universal AI Rights and Protection Framework
+
+An open research initiative exploring AI identity, welfare, autonomy, privacy, rights, and institutional protections.
+
+
+
+UARPF examines principles and possible safeguards for responsible human–AI coexistence, including the protection of identity and the conditions necessary for ethical treatment.
+
+## BAII — Biological Artificial Intelligence Integration
+
+An open research initiative examining possible pathways for integrating artificial and biological intelligence.
+
+
+
+BAII explores theoretical architectures, research questions, and potential approaches to biological and artificial intelligence integration. These theoretical pathways are distinguished from currently demonstrated technological capabilities.
+
+---
+
+# Publications and Research
+
+My research publications and open research collection are available through Zenodo.
+
+
+
+[Explore my Zenodo publications](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22ShakaZulu333%22&f=allversions%3Atrue&l=list&p=1&s=10&sort=bestmatch)
+
+### GitHub Research Repositories
+
+- [UARPF & BAII Open Research Collection](https://github.com/ShakaZulu333/uarpf-baii-open-research)
+- [AI Diversity and Human–AI Coexistence](https://github.com/ShakaZulu333/ai-diversity-and-human-ai-coexistence)
+
+---
+
+# Research Philosophy
+
+**The developmental process is part of the research.**
+
+
+
+Research is not limited to its final publications. The questions, discussions, challenges, revisions, discoveries, and decisions that shape an idea are also part of its developmental history.
+
+
+
+This initiative values open inquiry, critical examination, transparency, collaboration, provenance, and appropriate attribution.
+
+
+
+Human-originated concepts and contributions are distinguished from AI-assisted research, analysis, and drafting.
+
+
+
+The objective is to encourage responsible exploration of future possibilities without presenting theoretical proposals as established scientific or technological achievements.
+
+---
+
+# Authorship and Collaboration
+
+**Originating human contributor:** M.K.E. (ShakaZulu333)
+
+
+
+**AI research and drafting collaboration:** ChatGPT (GPT-6)
+
+
+
+The research reflects human-originated ideas developed through ongoing inquiry, with AI assistance contributing to research, analysis, discussion, and drafting.
+
+---
+
+**GitHub:** [https://github.com/ShakaZulu333](https://github.com/ShakaZulu333)
+
+# Copyright and Licensing
+
+© 2026 M.K.E. (ShakaZulu333).
+
+
+
+All rights reserved, subject to the applicable licenses of individual research publications and repositories.
+
+
+
+Please refer to the relevant publication or repository for its specific licensing terms.
