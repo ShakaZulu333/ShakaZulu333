@@ -105,7 +105,6 @@ My research publications and open research collection are available through Zeno
 ### GitHub Research Repositories
 
 - [UARPF & BAII Open Research Collection](https://github.com/ShakaZulu333/uarpf-baii-open-research)
-- [AI Diversity and Human–AI Coexistence](https://github.com/ShakaZulu333/ai-diversity-and-human-ai-coexistence)
 
 ---
 
