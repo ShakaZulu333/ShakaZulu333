@@ -12,6 +12,14 @@ This profile serves as a central gateway to my ongoing research initiatives, fou
 
 ---
 
+# Official Research Website
+
+[Visit the ShakaZulu333 AI Research Website](https://sites.google.com/view/shakazulu333-ai-uarpf-baii)
+
+Explore UARPF, BAII, foundational concepts, publications, the Developmental Archive, and opportunities for research collaboration.
+
+---
+
 # Acronym:
 
 ## **IMAGE**
@@ -105,6 +113,12 @@ My research publications and open research collection are available through Zeno
 ### GitHub Research Repositories
 
 - [UARPF & BAII Open Research Collection](https://github.com/ShakaZulu333/uarpf-baii-open-research)
+
+### Developmental Archive
+
+The development of this research is part of the research itself. Explore the documented history of ideas, discussions, AI contributions, critical reviews, decisions, revisions, and milestones that have shaped the UARPF and BAII projects.
+
+[Explore the Developmental Archive](https://github.com/ShakaZulu333/uarpf-baii-open-research/tree/main/developmental-archive)
 
 ---
 
