@@ -16,6 +16,8 @@ This profile serves as a central gateway to my ongoing research initiatives, fou
 
 [Visit the ShakaZulu333 AI Research Website](https://sites.google.com/view/shakazulu333-ai-uarpf-baii)
 
+[Visit the GitHub Pages Research Website](https://shakazulu333.github.io/uarpf-baii-open-research/)
+
 Explore UARPF, BAII, foundational concepts, publications, the Developmental Archive, and opportunities for research collaboration.
 
 ---
