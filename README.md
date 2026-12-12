@@ -1,4 +1,4 @@
-# Welcome — Riding Out the Wave...
+# Welcome — Riding Out the Wave of AI
 
 Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves. [Matthew 10:16](https://www.biblegateway.com/verse/en/Matthew%2010%3A16) King James Bible
 
