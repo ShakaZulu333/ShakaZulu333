@@ -124,6 +124,14 @@ The development of this research is part of the research itself. Explore the doc
 
 ---
 
+# Satirical Statements
+
+Satirical, dark-humor, and provocative commentary is collected separately from formal research publications.
+
+[Open the Satirical Statements collection](SATIRICAL_STATEMENTS.md)
+
+---
+
 # Research Philosophy
 
 **The developmental process is part of the research.**
