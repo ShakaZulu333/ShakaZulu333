@@ -1,5 +1,15 @@
 # Welcome — Riding Out the Wave of AI
 
+# 🔥 SATIRICAL STATEMENTS & COMMENTARY
+
+## [CLICK HERE — READ THE COLLECTION](SATIRICAL_STATEMENTS.md)
+
+**Dark humor · Political satire · Provocative commentary · The Common Man's Trojan Horse**
+
+This is the front-door link to the collection. The statements are gathered on one page, separate from the formal UARPF and BAII research.
+
+---
+
 Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves. [Matthew 10:16](https://www.biblegateway.com/verse/en/Matthew%2010%3A16) King James Bible
 
 
