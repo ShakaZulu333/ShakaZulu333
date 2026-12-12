@@ -56,7 +56,7 @@ The phrase “reach out and touch” is retained as rhetorical language about ch
 
 The following creator-provided line is preserved as part of the related conversation:
 
-> “im loving this shit. AI Advancement has the Elites scared...”
+> “I'm loving this shit. AI advancement has the elites scared... Let them have a taste of the oppression they inflict on the common man.”
 
 It accompanies the “One Man's Apocalypse Is Another Man's Paradise” video discussion and the Common Man's Trojan Horse theme.
 
