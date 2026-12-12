@@ -32,7 +32,7 @@ This is preserved as deliberately exaggerated dark humor, not as an instruction,
 
 ## 3. “Modernized Serfdom”
 
-> “most of the world funtions under "Modernized Serfdom" a system of debt bondage and bureaucratic slave masters... at the top are the Elites”
+> “most of the world functions under "Modernized Serfdom" a system of debt bondage and bureaucratic slave masters... at the top are the Elites”
 
 **Classification:** Provocative political / social commentary
 **Attribution:** M.K.E. (ShakaZulu333)
