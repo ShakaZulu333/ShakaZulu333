@@ -22,11 +22,11 @@ The creator-described sequence moves from an American flag to a pirate flag, acc
 
 ## 2. Apocalyptic dark-humor one-liner
 
-> “When the apocalypse isn't happening fast enough, sometimes you gotta help it along.”
+> “When the Apocalypse sleeps in, sometimes you gotta shake its bed...”
 
 **Classification:** Dark humor / satire  
 **Attribution:** M.K.E. (ShakaZulu333)  
-**Status:** Revised wording; this is the current version, superseding the earlier “speed things along for it” wording.
+**Status:** Current creator-approved wording; supersedes the earlier draft.
 
 This is preserved as deliberately exaggerated dark humor, not as an instruction, intention, or endorsement of causing harm.
 
@@ -34,8 +34,8 @@ This is preserved as deliberately exaggerated dark humor, not as an instruction,
 
 > “most of the world funtions under "Modernized Serfdom" a system of debt bondage and bureaucratic slave masters... at the top are the Elites”
 
-**Classification:** Provocative political / social commentary  \
-**Attribution:** M.K.E. (ShakaZulu333)  \
+**Classification:** Provocative political / social commentary
+**Attribution:** M.K.E. (ShakaZulu333)
 **Status:** Creator's original wording.
 
 This is preserved as the creator's rhetorical characterization and critique of debt, bureaucracy, and concentrated power. It is an opinionated political statement, not a verified empirical finding about the entire world.
