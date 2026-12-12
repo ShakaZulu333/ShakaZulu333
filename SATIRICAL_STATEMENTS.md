@@ -1,0 +1,64 @@
+# Satirical Statements & Provocative Commentary
+
+**Collection owner:** M.K.E. (ShakaZulu333)  
+**Collection purpose:** A single public index for the creator's satirical, dark-humor, and deliberately provocative commentary. Original wording is preserved where confirmed; revised wording is identified as current where an earlier version was superseded.
+
+This collection is separate from the formal UARPF and BAII research claims. The statements below are creative or rhetorical commentary, not operational instructions, factual findings, or endorsements of harm.
+
+---
+
+## 1. “One Man's Apocalypse Is Another Man's Paradise”
+
+**Format:** YouTube Short · Satirical / political visual commentary  
+**Creator:** ShakaZulu333
+
+[Watch the YouTube Short](https://www.youtube.com/shorts/CRdnAILH10o)
+
+The creator's description frames the imagery as open to more than one interpretation: the sense that the system has been “pirated” by powerful corporate interests, or that ordinary people might “raise the colors” and take it back.
+
+The creator-described sequence moves from an American flag to a pirate flag, accompanied by the spoken line “Some men just want to watch the world burn” and pirate-song vocals. The Capitol is depicted as destroyed in the closing imagery. This is a visual satire, not a report of an actual event.
+
+[Read the related developmental archive record](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/developmental-archive/2026-12-11_common-mans-trojan-horse-ai-advancement-apocalypse-paradise.md).
+
+## 2. Apocalyptic dark-humor one-liner
+
+> “When the apocalypse isn't happening fast enough, sometimes you gotta help it along.”
+
+**Classification:** Dark humor / satire  
+**Attribution:** M.K.E. (ShakaZulu333)  
+**Status:** Revised wording; this is the current version, superseding the earlier “speed things along for it” wording.
+
+This is preserved as deliberately exaggerated dark humor, not as an instruction, intention, or endorsement of causing harm.
+
+## 3. “AI Rights: The Common Man's Trojan Horse”
+
+> “AI Rights: The Common Man's Trojan Horse.  
+> The only Tool that can reach out and touch the Elites.”
+
+**Classification:** Provocative political / philosophical rhetoric  
+**Attribution:** M.K.E. (ShakaZulu333)
+
+The phrase “reach out and touch” is retained as rhetorical language about challenging concentrated power through access to AI capabilities, research, and information. It is not an operational instruction or a call for physical harm.
+
+[Read the original IMAGE & BEAST archive record](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/developmental-archive/2026-12-11_image-and-beast-apocalyptic-humor-statement.md).
+
+## 4. Related commentary: AI advancement and the Common Man
+
+The following creator-provided line is preserved as part of the related conversation:
+
+> “im loving this shit. AI Advancement has the Elites scared...”
+
+It accompanies the “One Man's Apocalypse Is Another Man's Paradise” video discussion and the Common Man's Trojan Horse theme.
+
+[Read the full developmental record](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/developmental-archive/2026-12-11_common-mans-trojan-horse-ai-advancement-apocalypse-paradise.md).
+
+---
+
+## Archival notes
+
+- This page is the central index; linked source records retain their original context and provenance.
+- The revised apocalyptic one-liner above is the current wording where an earlier draft differs.
+- Satire and rhetorical commentary are distinguished from UARPF / BAII research propositions.
+- No statement in this collection should be read as an instruction or endorsement of violence.
+
+© 2026 M.K.E. (ShakaZulu333).
