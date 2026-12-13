@@ -1,5 +1,9 @@
 # Welcome — Riding Out the Wave of AI
 
+## 🎬 Watch: Where Carbon Meets the Code
+
+[▶ Watch the video](https://shakazulu333.github.io/uarpf-baii-open-research/video.html)
+
 # 🔥 SATIRICAL STATEMENTS & COMMENTARY
 
 ## [CLICK HERE — READ THE COLLECTION](SATIRICAL_STATEMENTS.md)
