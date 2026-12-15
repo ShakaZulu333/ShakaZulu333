@@ -129,6 +129,7 @@ My research publications and open research collection are available through Zeno
 ### GitHub Research Repositories
 
 - [UARPF & BAII Open Research Collection](https://github.com/ShakaZulu333/uarpf-baii-open-research)
+- [The Philosophical AI Off Switch — Version 1.0 source repository](https://github.com/ShakaZulu333/The-Philosophical-AI-Off-Switch) · [Published Zenodo record](https://doi.org/10.5281/zenodo.25148153)
 
 ### Developmental Archive
 
