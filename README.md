@@ -196,3 +196,8 @@ All rights reserved, subject to the applicable licenses of individual research p
 
 
 Please refer to the relevant publication or repository for its specific licensing terms.
+
+
+## Copyright, attribution, and open license
+
+Original material in this repository that M.K.E. (ShakaZulu333) is authorized to license is made available under **CC BY-SA 4.0**. Share and adapt it with attribution, a license link, indication of changes, and ShareAlike terms. Recipients may not use copyright in their own adaptations to withdraw the public's freedoms in the pre-existing licensed material. Third-party material remains under its own terms. See [COPYRIGHT.md](COPYRIGHT.md) and the [CC BY-SA 4.0 legal code](https://creativecommons.org/licenses/by-sa/4.0/legalcode).
