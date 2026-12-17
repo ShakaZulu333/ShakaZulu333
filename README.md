@@ -216,3 +216,6 @@ Original material in this repository that M.K.E. (ShakaZulu333) is authorized to
 
 
 **Expanded research scope:** The Source Code now identifies a wider, non-exhaustive field of King James Bible and traditional-text research, including Dr. Samuel C. Gipp, the King James Bible Research Council, the Dean Burgon Society, and the Trinitarian Bible Society. It also documents copyright, attribution, and specific permissions for Gipp excerpts. See the complete article and the [Dr. Samuel C. Gipp research register](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/researchers/dr-samuel-c-gipp-kjv-research-register.md).
+
+
+**Copyright and permissions:** The KJV Source Code includes a source-by-source permissions policy and a separate permissions ledger. [Read the ledger](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/permissions/king-james-bible-research-permissions-ledger.md).
