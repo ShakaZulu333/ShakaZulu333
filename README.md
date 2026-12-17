@@ -213,3 +213,6 @@ Please refer to the relevant publication or repository for its specific licensin
 ## Copyright, attribution, and open license
 
 Original material in this repository that M.K.E. (ShakaZulu333) is authorized to license is made available under **CC BY-SA 4.0**. Share and adapt it with attribution, a license link, indication of changes, and ShareAlike terms. Recipients may not use copyright in their own adaptations to withdraw the public's freedoms in the pre-existing licensed material. Third-party material remains under its own terms. See [COPYRIGHT.md](COPYRIGHT.md) and the [CC BY-SA 4.0 legal code](https://creativecommons.org/licenses/by-sa/4.0/legalcode).
+
+
+**Expanded research scope:** The Source Code now identifies a wider, non-exhaustive field of King James Bible and traditional-text research, including Dr. Samuel C. Gipp, the King James Bible Research Council, the Dean Burgon Society, and the Trinitarian Bible Society. It also documents copyright, attribution, and specific permissions for Gipp excerpts. See the complete article and the [Dr. Samuel C. Gipp research register](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/researchers/dr-samuel-c-gipp-kjv-research-register.md).
