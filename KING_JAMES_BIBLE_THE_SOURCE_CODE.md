@@ -228,4 +228,4 @@ This integration establishes a substantial catalogue and research route into Gip
 Dr. Gipp and the King James Bible Research Council remain distinct research sources. Attribute each statement and argument to its actual author or organization.
 
 
-**Companion researcher dossier:** [Dr. Samuel C. Gipp — KJV Research Register](../researchers/dr-samuel-c-gipp-kjv-research-register.md)
+**Companion researcher dossier:** [Dr. Samuel C. Gipp — KJV Research Register](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/researchers/dr-samuel-c-gipp-kjv-research-register.md)
