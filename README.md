@@ -4,7 +4,7 @@
 
 # King James Bible: The Source Code
 
-**A featured research document on the King James Bible Research Council (KJBRC), its doctrinal statement, classroom, publications, conference videos, YouTube channel, and resources for the independent King James Bible examination.**
+**A featured research document on the King James Bible, Dr. Samuel C. Gipp, the King James Bible Research Council, the Dean Burgon Society, the Trinitarian Bible Society, and a wider field of preservation and traditional-text research. Includes a source register and copyright/permissions record.**
 
 [**OPEN THE COMPLETE DOCUMENT — KING JAMES BIBLE: THE SOURCE CODE**](KING_JAMES_BIBLE_THE_SOURCE_CODE.md)
 
