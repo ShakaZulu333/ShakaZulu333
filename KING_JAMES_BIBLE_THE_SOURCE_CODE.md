@@ -264,7 +264,7 @@ Online Answer Book: https://samgipp.com/category/books/answer/
 Bible history chapters: https://samgipp.com/category/bible-history/?order=asc  
 YouTube: https://www.youtube.com/@samgipp4210
 
-Gipp's books, Answer Book entries, history studies, articles, newsletters, and audio teaching are a substantial body of KJV research. See the dedicated [Dr. Samuel C. Gipp research register](../researchers/dr-samuel-c-gipp-kjv-research-register.md).
+Gipp's books, Answer Book entries, history studies, articles, newsletters, and audio teaching are a substantial body of KJV research. See the dedicated [Dr. Samuel C. Gipp research register](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/researchers/dr-samuel-c-gipp-kjv-research-register.md).
 
 ### Dean Burgon Society
 Official statement of purpose: https://www.deanburgonsociety.org/about/
@@ -329,3 +329,6 @@ TBS's own copyright policy says attributed extracts may be quoted up to 25 perce
 - **Next step for extended reproduction:** obtain direct written permission from the current rights-holder or publisher, unless a specific license or clearly applicable legal exception authorizes the intended use.
 
 Copyright will not be used as a reason to omit Gipp's contribution. His research will be made accessible through links, bibliographies, original analysis, short attributed quotations, and any additional material whose reuse is authorized.
+
+
+**Copyright and permissions ledger:** [Open the public research permissions ledger](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/permissions/king-james-bible-research-permissions-ledger.md)
