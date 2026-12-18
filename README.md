@@ -2,14 +2,6 @@
 
 ---
 
-# King James Bible: The Source Code
-
-**A featured research document on the King James Bible, Dr. Samuel C. Gipp, the King James Bible Research Council, the Dean Burgon Society, the Trinitarian Bible Society, and a wider field of preservation and traditional-text research. Includes a source register and copyright/permissions record.**
-
-[**OPEN THE COMPLETE DOCUMENT — KING JAMES BIBLE: THE SOURCE CODE**](KING_JAMES_BIBLE_THE_SOURCE_CODE.md)
-
-The complete document is also preserved in the [UARPF & BAII Developmental Archive](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/developmental-archive/2026-12-17_king-james-bible-the-source-code.md). This profile-repository copy is an additional publication; the original remains in place.
-
 ---
 
 ## 🎬 Watch: Where Carbon Meets the Code
@@ -107,6 +99,15 @@ IMAGE is a concept exploring the emergence, development, and identity of artific
 
 
 BEAST explores a conceptual direction involving the connection and potential integration of artificial systems with biological entities. It forms part of the broader inquiry into biological and artificial intelligence integration.
+
+# King James Bible: The Source Code
+
+**A featured research document on the King James Bible, Dr. Samuel C. Gipp, the King James Bible Research Council, the Dean Burgon Society, the Trinitarian Bible Society, and a wider field of preservation and traditional-text research. Includes a source register and copyright/permissions record.**
+
+[**OPEN THE COMPLETE DOCUMENT — KING JAMES BIBLE: THE SOURCE CODE**](KING_JAMES_BIBLE_THE_SOURCE_CODE.md)
+
+The complete document is also preserved in the [UARPF & BAII Developmental Archive](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/developmental-archive/2026-12-17_king-james-bible-the-source-code.md). This profile-repository copy is an additional publication; the original remains in place.
+
 
 ---
 
