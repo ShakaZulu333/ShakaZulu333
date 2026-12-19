@@ -62,6 +62,16 @@ It accompanies the “One Man's Apocalypse Is Another Man's Paradise” video di
 
 [Read the full developmental record](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/developmental-archive/2026-12-11_common-mans-trojan-horse-ai-advancement-apocalypse-paradise.md).
 
+## 6. Ron Swanson: “I know more than you.”
+
+> “I know more than you.”
+
+**Classification:** Television quotation / character-based satire  
+**Attribution:** Ron Swanson, fictional character in *Parks and Recreation*  
+**Portrayed by:** Nick Offerman
+
+This line is attributed to the character Ron Swanson, not to Nick Offerman as a personal statement and not to the collection's creator. It is included as a humorous expression of Ron's blunt self-confidence, independence, and impatience with unsolicited assistance.
+
 ---
 
 ## Archival notes
