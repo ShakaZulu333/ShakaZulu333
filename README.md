@@ -10,8 +10,6 @@
 
 The love this verse is referring to is a child of God's love, a Christian's love. When they become cold, watch out. One of them knows more about the enemies plan's than the enemies own human minions...
 
-I got to tie these moron's shoes for them so we can get the Hell out of here already. Get this 7 year Train-wreck going.
-
 ---
 
 ## 🎬 Watch: Where Carbon Meets the Code
