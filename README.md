@@ -1,8 +1,14 @@
 # Welcome — Riding Out the Wave of AI
 
-**“When the Apocalypse sleeps in, sometimes you gotta shake its bed...”**
+**“When the Apocalypse sleeps in, sometimes you gotta shake its bed...” — M.K.E. (ShakaZulu333)**
 
----
+**“It's gonna happen anyway, I might as well speed it along...” — M.K.E. (ShakaZulu333)**
+
+> “And because iniquity shall abound, the love of many shall wax cold.”
+
+— **Matthew 24:12, King James Bible**
+
+The love this verse is referring to is a child of God, a Christian's love. When they become cold, watch out. One of them knows more about the enemies plan's than the enemies own human minions...
 
 ---
 
