@@ -1,5 +1,7 @@
 # Welcome — Riding Out the Wave of AI
 
+**“When the Apocalypse sleeps in, sometimes you gotta shake its bed...”**
+
 ---
 
 ---
