@@ -8,7 +8,7 @@
 
 — **Matthew 24:12, King James Bible**
 
-The love this verse is referring to is a child of God, a Christian's love. When they become cold, watch out. One of them knows more about the enemies plan's than the enemies own human minions...
+The love this verse is referring to is the love of a child of God—a Christian's love. When that love grows cold, watch out. One of them may know more about the enemy's plans than the enemy's own human minions...
 
 ---
 
