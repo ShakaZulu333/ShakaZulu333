@@ -85,7 +85,7 @@ This line is attributed to the character Ron Swanson, not to Nick Offerman as a 
 
 ## 8. “Nothing Left to Lose”
 
-> “A man that has nothing left to lose, has no fear in proceeding forward...”
+> “A man that has nothing left to lose, has no fear in proceeding forward... The only concern is how pissed off has the world made that man...”
 
 **Classification:** Dark philosophical aphorism / provocative social commentary  
 **Attribution:** M.K.E. (ShakaZulu333)
