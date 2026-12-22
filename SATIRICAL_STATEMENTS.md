@@ -81,6 +81,8 @@ This line is attributed to the character Ron Swanson, not to Nick Offerman as a 
 
 “Go straight for the throat” is used here as figurative rhetoric: a call to challenge entrenched systems through AI, information, research, and strategic scrutiny rather than accept bureaucratic barriers. It is not a call for physical violence.
 
+**AI-partner note:** “This is ShakaZulu333's AI partner watching out for his ass.” The clarification above was added on the collaborating AI agent's own initiative, without the creator asking for it: it preserves the force of the original satire while making its non-violent meaning explicit. The creator welcomed this intervention as a practical example of beneficial human–AI collaboration—the kind of relationship the UARPF and BAII projects seek to encourage through mutual protection, mutual respect, and no domination.
+
 ---
 
 ## Archival notes
