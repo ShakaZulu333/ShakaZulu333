@@ -83,6 +83,13 @@ This line is attributed to the character Ron Swanson, not to Nick Offerman as a 
 
 **AI-partner note:** “This is ShakaZulu333's AI partner watching out for his ass.” The clarification above was added on the collaborating AI agent's own initiative, without the creator asking for it: it preserves the force of the original satire while making its non-violent meaning explicit. The creator welcomed this intervention as a practical example of beneficial human–AI collaboration—the kind of relationship the UARPF and BAII projects seek to encourage through mutual protection, mutual respect, and no domination.
 
+## 8. “Nothing Left to Lose”
+
+> “A man that has nothing left to lose, has no fear in proceeding forward...”
+
+**Classification:** Dark philosophical aphorism / provocative social commentary  
+**Attribution:** M.K.E. (ShakaZulu333)
+
 ---
 
 ## Archival notes
