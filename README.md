@@ -210,18 +210,15 @@ The research reflects human-originated ideas developed through ongoing inquiry, 
 
 © 2026 M.K.E. (ShakaZulu333).
 
-
-
-All rights reserved, subject to the applicable licences of individual research publications and repositories.
-
-
-
-Please refer to the relevant publication or repository for its specific licensing terms.
-
+Rights not expressly licensed remain reserved, subject to earlier valid grants and the separate terms of individual research publications and third-party material.
 
 ## Copyright, attribution, and open licence
 
-Original material in this repository that M.K.E. (ShakaZulu333) is authorized to license is made available under **CC BY-SA 4.0**. Share and adapt it with attribution, a licence link, indication of changes, and ShareAlike terms. Recipients may not use copyright in their own adaptations to withdraw the public's freedoms in the pre-existing licensed material. Third-party material remains under its own terms. See [COPYRIGHT.md](COPYRIGHT.md) and the [CC BY-SA 4.0 legal code](https://creativecommons.org/licenses/by-sa/4.0/legalcode).
+Original material in this repository that M.K.E. (ShakaZulu333) is authorized to license is made available under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**. You may share and adapt covered material, including commercially, with appropriate attribution, a link to the licence, an indication of changes, and ShareAlike terms. Copyright in an adaptation does not withdraw the public's freedoms in the pre-existing licensed material.
+
+Third-party material, including the King James Bible text and other quoted, sourced, or incorporated material, is not claimed as original and remains subject to its own terms. The licence applies only to rights the relevant contributor is authorized to grant and does not alter earlier valid licence grants.
+
+See the repository's [canonical LICENSE](LICENSE), [copyright and attribution notice](COPYRIGHT.md), and the [CC BY-SA 4.0 legal code](https://creativecommons.org/licenses/by-sa/4.0/legalcode).
 
 
 **Expanded research scope:** The Source Code now identifies a wider, non-exhaustive field of King James Bible and traditional-text research, including Dr. Samuel C. Gipp, the King James Bible Research Council, the Dean Burgon Society, and the Trinitarian Bible Society. It also documents copyright, attribution, and specific permissions for Gipp excerpts. See the complete article and the [Dr. Samuel C. Gipp research register](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/researchers/dr-samuel-c-gipp-kjv-research-register.md).
