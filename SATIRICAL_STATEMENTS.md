@@ -72,6 +72,15 @@ It accompanies the “One Man's Apocalypse Is Another Man's Paradise” video di
 
 This line is attributed to the character Ron Swanson, not to Nick Offerman as a personal statement and not to the collection's creator. It is included as a humorous expression of Ron's blunt self-confidence, independence, and impatience with unsolicited assistance.
 
+## 7. “The Bureaucratic Judicial System and AI”
+
+> “Why screw around in their rigged Bureaucratic Judicial Systems when you can go straight for the throat using AI?”
+
+**Classification:** Provocative political / technological satire  
+**Attribution:** M.K.E. (ShakaZulu333)
+
+“Go straight for the throat” is used here as figurative rhetoric: a call to challenge entrenched systems through AI, information, research, and strategic scrutiny rather than accept bureaucratic barriers. It is not a call for physical violence.
+
 ---
 
 ## Archival notes
