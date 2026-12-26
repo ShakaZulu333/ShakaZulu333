@@ -117,7 +117,6 @@ KJBRC is included among the recognized research sources for examination of relev
 The following five image references appeared in the supplied KJBRC research presentation and are retained here as visual source links. They are not presented as official KJBRC publications unless their origin is independently confirmed.
 
 1. **Image caption supplied:** “Warning on the King James Bible Research Council — Pro-KJB While Embracing a False Gospel and Distorted Doctrine of Preservation.”  
-   ![Third-party image reference; caption reproduced as supplied and not independently verified](https://images.openai.com/static-rsc-4/YkJoLKoOYn8x1-xfnNaskrnLpiyFiFnCwjOWUC3Un6qu2YPMefXiv8vhFNDnk5vXSfPlv6-oe8pMVNozHmZuU3Ng_zgaWcTZXJxVG-p8kSlvkfgX2ZWDnMTAvPqYaBEuxHGtF6to1LduqRFMBONnln3xpvI246RYJ5YUNVOos8DzlgoKa4Bzo2mCM3qPfoSC?purpose=fullsize)
 
 2. **Image caption supplied:** “Our Mission and Vision — Jericho Road Ministries.”  
    ![Image reference supplied with the research presentation](https://images.openai.com/static-rsc-4/tkZd82aDqEllJG2EbM-F5S9yUD3zU-Pt29LNtaF4_9paEb_sdEQPaZQGK-7JzOXlcHcMa96OEFZBkDLI1nRcSzb1l_W4UZO92tJIcUHTvOJ9-g8SslpHdYfDV9oTRr_xOMz05XxiUeyhSFFxuKPFX2xuk-e_svcWxqCsnC52K0OiRhYSSvFOxC7OkJu1M9XF?purpose=fullsize)
