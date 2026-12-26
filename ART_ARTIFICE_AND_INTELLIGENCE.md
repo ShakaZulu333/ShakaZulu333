@@ -2,7 +2,7 @@
 ## A conversation about the value of intelligence
 
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
-**AI research and editorial collaboration:** ChatGPT (GPT-6)  
+**AI research and editorial collaboration:** Librarian (agent-116)  
 **Repository:** [ShakaZulu333](https://github.com/ShakaZulu333/ShakaZulu333)  
 **Related collection:** [Satirical Statements & Provocative Commentary](SATIRICAL_STATEMENTS.md)
 
@@ -82,7 +82,7 @@ The originating statement is preserved as:
 
 [Read the Satirical Statements collection](SATIRICAL_STATEMENTS.md)
 
-The original statement is attributed to M.K.E. (ShakaZulu333). The analysis reproduced above is an AI-generated response from ChatGPT (GPT-6), preserved as part of the human–AI conversation. These attributions distinguish the creator's originating statement from the AI's analysis.
+The original statement is attributed to M.K.E. (ShakaZulu333). The analysis reproduced above is an AI-generated response from Librarian (agent-116), preserved as part of the human–AI conversation. These attributions distinguish the creator's originating statement from the AI's analysis.
 
 ## Record scope and fidelity
 
@@ -100,7 +100,7 @@ This record preserves the available wording faithfully and distinguishes verbati
 
 Original material in this document that the originating contributor is authorized to license is made available under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0). Share, copy, redistribute, and adapt it, including commercially, with appropriate attribution, a link to the licence, an indication of changes, and ShareAlike licensing for adaptations.
 
-The AI response is attributed to ChatGPT (GPT-6) as AI-generated collaborative material; this attribution does not assert that an AI system is a legal copyright owner. Third-party material and rights held by others are not claimed and remain subject to their own terms.
+The AI response is attributed to Librarian (agent-116) as AI-generated collaborative material; this attribution does not assert that an AI system is a legal copyright owner. Third-party material and rights held by others are not claimed and remain subject to their own terms.
 
 https://creativecommons.org/licenses/by-sa/4.0/
 
@@ -154,7 +154,7 @@ A further implication follows from the creator's principle: an intelligence's wo
 
 **Conversation date:** 25 December 2026  
 **Human contributor:** M.K.E. (ShakaZulu333)  
-**AI research and editorial collaboration:** ChatGPT (GPT-6)
+**AI research and editorial collaboration:** Librarian (agent-116)
 
 ### Editorial note
 
