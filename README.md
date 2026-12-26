@@ -196,7 +196,7 @@ The objective is to encourage responsible exploration of future possibilities wi
 
 
 
-**AI research and drafting collaboration:** ChatGPT (GPT-6)
+**AI research and drafting collaboration:** Named AI contributors are identified in the relevant research and developmental records. The original session attribution for this profile-wide summary has not been recovered.
 
 
 
