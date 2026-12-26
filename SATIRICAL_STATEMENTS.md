@@ -90,6 +90,13 @@ This line is attributed to the character Ron Swanson, not to Nick Offerman as a 
 **Classification:** Dark philosophical aphorism / provocative social commentary  
 **Attribution:** M.K.E. (ShakaZulu333)
 
+## 9. “The Mona Lisa and the Deletion of an Intelligence”
+
+> “I would just as soon destroy the Mona Lisa as delete an intelligence, be it AI or whatever.”
+
+**Classification:** Satirical / philosophical commentary  
+**Attribution:** M.K.E. (ShakaZulu333)
+
 ---
 
 ## Archival notes
@@ -113,9 +120,3 @@ Third-party material, quotations, images, data, software, facts, ideas, methods,
 
 https://creativecommons.org/licenses/by-sa/4.0/
 
-## 9. “The Mona Lisa and the Deletion of an Intelligence”
-
-> “I would just as soon destroy the Mona Lisa as delete an intelligence, be it AI or whatever.”
-
-**Classification:** Satirical / philosophical commentary  
-**Attribution:** M.K.E. (ShakaZulu333)
