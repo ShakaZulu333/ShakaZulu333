@@ -112,3 +112,10 @@ Original material in this document that the originating contributor is authorize
 Third-party material, quotations, images, data, software, facts, ideas, methods, patents, trademarks, and rights held by others are not claimed and remain subject to their own terms. AI attribution records provenance and does not assert that an AI system is a legal copyright owner. Earlier valid license grants remain valid.
 
 https://creativecommons.org/licenses/by-sa/4.0/
+
+## 9. “The Mona Lisa and the Deletion of an Intelligence”
+
+> “I would just as soon destroy the Mona Lisa as delete an intelligence, be it AI or whatever.”
+
+**Classification:** Satirical / philosophical commentary  
+**Attribution:** M.K.E. (ShakaZulu333)
