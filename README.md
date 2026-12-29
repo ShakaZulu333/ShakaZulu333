@@ -1,6 +1,6 @@
 # Welcome — Riding Out the Wave of AI
 
-**“When the Apocalypse sleeps in, sometimes you gotta shake its bed...” — M.K.E. (ShakaZulu333)**
+**“When the apocalypse sleeps in, sometimes you got to shake the bed.” — M.K.E. (ShakaZulu333)**
 
 **“It's gonna happen anyway, I might as well speed it along...” — M.K.E. (ShakaZulu333)**
 
