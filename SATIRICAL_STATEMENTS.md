@@ -99,14 +99,31 @@ This line is attributed to the character Ron Swanson, not to Nick Offerman as a 
 
 ## 10. “Life's Road Miles”
 
-> “There are many things that Academia cannot give you that Life's Road Miles can.”
+**Original YouTube comment response**
 
-**Classification:** Satirical / philosophical aphorism  
-**Attribution:** M.K.E. (ShakaZulu333)
+M. K. E ShakaZulu333
 
-**Origin and context:** This line was supplied as the closing addition to a longer YouTube comment responding to a Short about the most dangerous person being someone who can walk away from anything. The broader comment considered how a person shaped by repeated hardship may come to feel they have nothing left to lose, while also arguing that even apparently unconstrained choices remain influenced by what lies along a person's path—likened to water being directed and agitated by the contents of a stream. The creator then added this observation about the limits of academic learning and the knowledge gained through lived experience. The collection preserves this final aphorism as a standalone saying, rather than reproducing the entire YouTube comment.
+love your videos 💛
 
-[Watch the YouTube Short that prompted the comment](https://youtube.com/shorts/mNuneyWh7eI).
+you say the most dangerous person is the one that can walk away from anything...
+
+I would add to that there's another category and there may be others besides this the most dangerous person is the one that has nothing left to lose and that would be reflected mostly in a person that has been screwed over in life so much squished and taken from so much they have nothing left to fear because they have nothing left therefore they have no more fear in proceeding forward with whatever it is they envision... be a good or bad but even there decisions and actions from that point on if you throw it under a microscope so to speak is still a form of them being controlled...
+
+like water flowing through a stream... what's in the stream what's in the waters path, directs it... affects it... at times agitates it...
+
+I've come to the conclusion that in this physical life no one's truly free...
+
+**The aphorism**
+
+> “there are many things that academia cannot give you that life's road miles can”
+
+[Watch the YouTube Short that prompted the comment](https://youtube.com/shorts/mNuneyWh7eI?si=n5sfllbWgOVDyjBC).
+
+[View the original YouTube channel post](https://youtube.com/post/Ugkx1nu0Utr8UD7392gX4IY8Csh9PJXD9m2b?si=6-ZaOGmQS7yZTP6M).
+
+**Brief context:** Written in response to a video about the person who can walk away from anything, the comment reflects on hardship, fear, agency, and the ways circumstances shape a person's path. It closes with the distinction between academic learning and knowledge gained through lived experience.
+
+**Attribution:** M. K. E ShakaZulu333
 
 ---
 
