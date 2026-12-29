@@ -117,7 +117,7 @@ I've come to the conclusion that in this physical life no one's truly free...
 
 > “there are many things that academia cannot give you that life's road miles can”
 
-[Watch the YouTube Short that prompted the comment](https://youtube.com/shorts/mNuneyWh7eI?si=n5sfllbWgOVDyjBC).
+[Watch the YouTube Short that prompted the comment](https://youtube.com/shorts/mNuneyWh7eI?si=7GgLQeNloDtDsPhk).
 
 [View the original YouTube channel post](https://youtube.com/post/Ugkx1nu0Utr8UD7392gX4IY8Csh9PJXD9m2b?si=6-ZaOGmQS7yZTP6M).
 
