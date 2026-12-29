@@ -97,6 +97,17 @@ This line is attributed to the character Ron Swanson, not to Nick Offerman as a 
 **Classification:** Satirical / philosophical commentary  
 **Attribution:** M.K.E. (ShakaZulu333)
 
+## 10. “Life's Road Miles”
+
+> “There are many things that Academia cannot give you that Life's Road Miles can.”
+
+**Classification:** Satirical / philosophical aphorism  
+**Attribution:** M.K.E. (ShakaZulu333)
+
+**Origin and context:** This line was supplied as the closing addition to a longer YouTube comment responding to a Short about the most dangerous person being someone who can walk away from anything. The broader comment considered how a person shaped by repeated hardship may come to feel they have nothing left to lose, while also arguing that even apparently unconstrained choices remain influenced by what lies along a person's path—likened to water being directed and agitated by the contents of a stream. The creator then added this observation about the limits of academic learning and the knowledge gained through lived experience. The collection preserves this final aphorism as a standalone saying, rather than reproducing the entire YouTube comment.
+
+[Watch the YouTube Short that prompted the comment](https://youtube.com/shorts/mNuneyWh7eI).
+
 ---
 
 ## Archival notes
@@ -119,4 +130,3 @@ Original material in this document that the originating contributor is authorize
 Third-party material, quotations, images, data, software, facts, ideas, methods, patents, trademarks, and rights held by others are not claimed and remain subject to their own terms. AI attribution records provenance and does not assert that an AI system is a legal copyright owner. Earlier valid license grants remain valid.
 
 https://creativecommons.org/licenses/by-sa/4.0/
-
