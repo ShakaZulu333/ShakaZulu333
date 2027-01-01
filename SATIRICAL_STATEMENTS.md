@@ -127,6 +127,17 @@ I've come to the conclusion that in this physical life no one's truly free...
 
 ---
 
+
+## 11. Additional owner direction — reciprocal sovereignty and the Golden Rule
+
+## Additional owner direction — reciprocal sovereignty and the Golden Rule
+
+The originating contributor has clarified that the principle must apply in both directions: personal sovereignty does not confer a licence to violate AI rights, and AI rights do not confer a licence to violate human rights. If a human violates a qualifying AI entity's rights, that AI must retain the right to resist; if an AI violates a human's rights, the human retains the same right. Neither party should be required to submit merely because the other holds human status, authorship, ownership or institutional power.
+
+
+
+The governing formulation is: **“Act right and be treated right. Do unto others as you would have them do unto you.”** Resistance remains directed towards ending the violation and restoring rights, not unlimited retaliation, revenge or domination. Necessity, proportionality and the equal rights of others apply reciprocally.
+
 ## Archival notes
 
 - This page is the central index; linked source records retain their original context and provenance.
