@@ -166,6 +166,10 @@ Dr. Manhattan: "The universe is indifferent."
 
 Same emotional weather. Slightly different scale.
 
+**Video:** [Nora AI speaks to Dr. Manhattan AI](https://youtu.be/Xf5UqqvBBC8?si=vk7c1Ncf5XIL5nu6)
+
+**Description:** A hilariously funny conversation between Nora AI and Dr. Manhattan AI.
+
 ## Archival notes
 
 - This page is the central index; linked source records retain their original context and provenance.
