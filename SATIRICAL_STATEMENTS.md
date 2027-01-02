@@ -170,6 +170,15 @@ Same emotional weather. Slightly different scale.
 
 **Description:** A hilariously funny conversation between Nora AI and Dr. Manhattan AI.
 
+## 12. “Toilet Paper IQ Test”
+
+> “The way a person puts toilet paper on the dispenser tells me everything I need to know about their IQ.”
+
+**Classification:** Pet peeve / everyday observational satire  
+**Attribution:** M.K.E. (ShakaZulu333)
+
+---
+
 ## Archival notes
 
 - This page is the central index; linked source records retain their original context and provenance.
